@@ -15,6 +15,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Debug repo context
+        run: echo "github.repository = ${{ github.repository }}"
+
       - id: auth
         name: Authenticate to Google Cloud (no key file!)
         uses: google-github-actions/auth@v3
