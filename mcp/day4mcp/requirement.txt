@@ -1,0 +1,9 @@
+# Python packages needed for this example.
+# Install them with:  pip install -r requirement.txt
+#
+# Note: this version authenticates with a plain API key, so we don't need
+# azure-identity or azure-ai-projects at all — just the openai package
+# (Azure OpenAI's Responses API is OpenAI-compatible) and python-dotenv.
+
+openai>=1.50.0        # Client used to call the Responses API + MCP tool
+python-dotenv>=1.0.0  # Loads settings from the .env file
