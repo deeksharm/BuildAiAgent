@@ -1,0 +1,9 @@
+openai>=1.55.0
+azure-identity>=1.19.0
+python-dotenv>=1.0.1
+chromadb>=0.5.20
+gremlinpython>=3.7.2
+networkx>=3.3
+pandas>=2.2.0
+pyarrow>=17.0.0
+nest-asyncio>=1.6.0

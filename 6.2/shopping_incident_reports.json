@@ -1,0 +1,42 @@
+[
+  {
+    "doc_id": "DOC-1",
+    "title": "Laptop Delivery Delays During Diwali Sale",
+    "product": "Laptop-Pro-15",
+    "seller": "TechWorld Store",
+    "warehouse": "Mumbai-Central-WH",
+    "region": "West-India",
+    "policy": "Consumer-Protection-Act",
+    "text": "During the Diwali sale, Laptop-Pro-15 orders faced 5-day shipping delays. Root cause was traced to TechWorld Store's inventory stored at Mumbai-Central-WH, which hit capacity overload. Laptop-Pro-15 is a high-value electronics item and falls under the Consumer Protection Act for guaranteed delivery timelines."
+  },
+  {
+    "doc_id": "DOC-2",
+    "title": "Mumbai Warehouse Flood Damage Report",
+    "product": "Wireless-Headphones",
+    "seller": "GadgetHub",
+    "warehouse": "Mumbai-Central-WH",
+    "region": "West-India",
+    "policy": "E-Commerce-Rules-2020",
+    "text": "Mumbai-Central-WH reported flooding during monsoon season. Both TechWorld Store and GadgetHub use Mumbai-Central-WH as their primary shipping warehouse. Wireless-Headphones sold by GadgetHub had 200 units water-damaged. GadgetHub must follow E-Commerce-Rules-2020 for refund processing within 7 days."
+  },
+  {
+    "doc_id": "DOC-3",
+    "title": "Smart Watch Bundle Offer Disruption Notice",
+    "product": "Smart-Watch-X",
+    "seller": "SoundMax Electronics",
+    "warehouse": "Pune-Seller-WH",
+    "region": "West-India",
+    "policy": "Return-Policy-30Day",
+    "text": "Smart-Watch-X is sold by SoundMax Electronics from their own Pune facility. Smart-Watch-X is part of a popular combo bundle with Laptop-Pro-15. When customers order the bundle, both items must ship together. If Laptop-Pro-15 is unavailable, the Smart-Watch-X bundle cannot be fulfilled either."
+  },
+  {
+    "doc_id": "DOC-4",
+    "title": "Platform Compliance Review - Warehouse Disruption Policy",
+    "product": "Laptop-Pro-15",
+    "seller": "TechWorld Store",
+    "warehouse": "Mumbai-Central-WH",
+    "region": "West-India",
+    "policy": "Consumer-Protection-Act",
+    "text": "Under the Consumer Protection Act, e-commerce platforms must deliver within promised timelines for electronics above Rs 10,000. If a shared warehouse is disrupted, all sellers and products using that warehouse face compliance risk. Platforms must notify affected customers within 24 hours of any delay exceeding 48 hours."
+  }
+]
